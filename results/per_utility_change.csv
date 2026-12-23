@@ -1,4 +1,4 @@
-key,utility,state,ownership,customers_2025,saidi_all_base,saidi_all_recent,saidi_nomed_base,saidi_nomed_recent,med_min_base,med_min_recent,auto_all_recent_years,worse_all,worse_nomed,worse_med
+key,utility,state,ownership,customers_2025,saidi_all_base,saidi_all_recent,saidi_nomed_base,saidi_nomed_recent,med_min_base,med_min_recent,auto_all_recent_years,up_all,up_nomed,up_med
 6452-FL,Florida Power & Light Co,FL,Investor Owned,6071776,67.5,275.7,65.9,46.6,1.6,229.1,True,True,False,True
 14328-CA,Pacific Gas & Electric Co.,CA,Investor Owned,5633083,133.3,497.9,111.1,246.4,22.2,251.4,True,True,True,True
 17609-CA,Southern California Edison Co,CA,Investor Owned,5343161,109.9,273.1,95.8,104.2,14.2,168.9,True,True,True,True

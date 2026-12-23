@@ -124,9 +124,9 @@ def analyze(df: pd.DataFrame) -> dict:
             "auto_all_recent_years": bool(auto_recent),
         })
     per_df = pd.DataFrame(per)
-    per_df["worse_all"] = per_df["saidi_all_recent"] > per_df["saidi_all_base"]
-    per_df["worse_nomed"] = per_df["saidi_nomed_recent"] > per_df["saidi_nomed_base"]
-    per_df["worse_med"] = per_df["med_min_recent"] > per_df["med_min_base"]
+    per_df["up_all"] = per_df["saidi_all_recent"] > per_df["saidi_all_base"]
+    per_df["up_nomed"] = per_df["saidi_nomed_recent"] > per_df["saidi_nomed_base"]
+    per_df["up_med"] = per_df["med_min_recent"] > per_df["med_min_base"]
     cust = per_df["customers_2025"]
 
     by_owner = []
@@ -136,8 +136,8 @@ def analyze(df: pd.DataFrame) -> dict:
         by_owner.append({
             "ownership": own,
             "utilities": int(len(g)),
-            "pct_worse_all": r(100 * g["worse_all"].mean()),
-            "pct_worse_nomed": r(100 * g["worse_nomed"].mean()),
+            "pct_worse_all": r(100 * g["up_all"].mean()),
+            "pct_worse_nomed": r(100 * g["up_nomed"].mean()),
             "saidi_all_base_wavg": r(wavg(g["saidi_all_base"], g["customers_2025"])),
             "saidi_all_recent_wavg": r(wavg(g["saidi_all_recent"], g["customers_2025"])),
         })
@@ -175,10 +175,10 @@ def analyze(df: pd.DataFrame) -> dict:
         "saidi_all_median_recent": r(yearly_df[yearly_df["year"].isin(RECENT)]["saidi_all_median"].mean()),
         "saidi_all_change_pct_ex2024": r(100 * (yearly_df[yearly_df["year"].isin([2022, 2023, 2025])]["saidi_all_wavg"].mean() / b["saidi_all_wavg"] - 1)),
         "med_share_ex2024_pct": r(100 * yearly_df[yearly_df["year"].isin([2022, 2023, 2025])]["med_minutes_wavg"].mean() / yearly_df[yearly_df["year"].isin([2022, 2023, 2025])]["saidi_all_wavg"].mean()),
-        "pct_utilities_worse_all": r(100 * per_df["worse_all"].mean()),
-        "pct_utilities_worse_nomed": r(100 * per_df["worse_nomed"].mean()),
-        "pct_customers_worse_all": r(100 * cust[per_df["worse_all"]].sum() / cust.sum()),
-        "pct_customers_worse_med": r(100 * cust[per_df["worse_med"]].sum() / cust.sum()),
+        "pct_utilities_worse_all": r(100 * per_df["up_all"].mean()),
+        "pct_utilities_worse_nomed": r(100 * per_df["up_nomed"].mean()),
+        "pct_customers_worse_all": r(100 * cust[per_df["up_all"]].sum() / cust.sum()),
+        "pct_customers_worse_med": r(100 * cust[per_df["up_med"]].sum() / cust.sum()),
     }
     return {"headline": headline, "yearly": yearly, "by_ownership": by_owner,
             "by_auto_recording": by_auto, "per_utility": per_df}
