@@ -1,0 +1,26 @@
+[
+  {
+    "ownership": "Cooperative",
+    "utilities": 201,
+    "pct_worse_all": 67.2,
+    "pct_worse_nomed": 62.2,
+    "saidi_all_base_wavg": 268.7,
+    "saidi_all_recent_wavg": 534.0
+  },
+  {
+    "ownership": "Investor Owned",
+    "utilities": 110,
+    "pct_worse_all": 68.2,
+    "pct_worse_nomed": 45.5,
+    "saidi_all_base_wavg": 228.8,
+    "saidi_all_recent_wavg": 431.3
+  },
+  {
+    "ownership": "Municipal",
+    "utilities": 43,
+    "pct_worse_all": 55.8,
+    "pct_worse_nomed": 69.8,
+    "saidi_all_base_wavg": 126.7,
+    "saidi_all_recent_wavg": 297.3
+  }
+]

@@ -1,0 +1,16 @@
+[
+  {
+    "auto_recorded_all_recent_years": false,
+    "utilities": 74,
+    "customers_m": 10.99,
+    "saidi_nomed_recent_wavg": 117.8,
+    "saidi_nomed_recent_median": 112.2
+  },
+  {
+    "auto_recorded_all_recent_years": true,
+    "utilities": 290,
+    "customers_m": 88.38,
+    "saidi_nomed_recent_wavg": 125.0,
+    "saidi_nomed_recent_median": 112.7
+  }
+]

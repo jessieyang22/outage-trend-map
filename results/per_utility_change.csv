@@ -1,0 +1,365 @@
+key,utility,state,ownership,customers_2025,saidi_all_base,saidi_all_recent,saidi_nomed_base,saidi_nomed_recent,med_min_base,med_min_recent,auto_all_recent_years,worse_all,worse_nomed,worse_med
+6452-FL,Florida Power & Light Co,FL,Investor Owned,6071776,67.5,275.7,65.9,46.6,1.6,229.1,True,True,False,True
+14328-CA,Pacific Gas & Electric Co.,CA,Investor Owned,5633083,133.3,497.9,111.1,246.4,22.2,251.4,True,True,True,True
+17609-CA,Southern California Edison Co,CA,Investor Owned,5343161,109.9,273.1,95.8,104.2,14.2,168.9,True,True,True,True
+4110-IL,Commonwealth Edison Co,IL,Investor Owned,4194773,152.3,100.6,69.3,36.2,83.0,64.4,True,False,False,False
+8901-TX,CenterPoint Energy,TX,Investor Owned,2898292,173.1,1620.9,115.8,148.5,57.3,1472.4,True,True,True,True
+5109-MI,DTE Electric Company,MI,Investor Owned,2275368,551.0,739.0,185.3,155.6,365.7,583.4,True,True,False,True
+5416-NC,"Duke Energy Carolinas, LLC",NC,Investor Owned,2193740,355.3,728.1,138.0,179.0,217.3,549.1,True,True,True,True
+4254-MI,Consumers Energy Co - (MI),MI,Investor Owned,1899459,642.1,745.0,187.8,164.9,454.3,580.1,True,True,False,True
+14940-PA,PECO Energy Co,PA,Investor Owned,1698536,391.2,222.1,68.2,66.1,323.0,156.0,True,False,False,False
+13573-NY,Niagara Mohawk Power Corp.,NY,Investor Owned,1692175,209.2,320.1,119.4,137.8,89.8,182.3,True,True,True,True
+3046-NC,Duke Energy Progress - (NC),NC,Investor Owned,1679755,340.3,742.3,123.7,143.8,216.7,598.5,True,True,True,True
+11208-CA,Los Angeles Department of Water & Power,CA,Municipal,1571400,78.4,239.3,78.4,113.7,0.0,125.6,False,True,True,True
+14006-OH,Ohio Power Co,OH,Investor Owned,1543930,265.9,273.0,185.7,150.3,80.2,122.7,True,True,False,True
+15466-CO,Public Service Co of Colorado,CO,Investor Owned,1542120,100.0,274.9,89.1,137.1,10.9,137.8,True,True,True,True
+16609-CA,San Diego Gas & Electric Co,CA,Investor Owned,1541412,71.4,119.3,60.8,69.8,10.5,49.4,True,True,True,True
+14715-PA,PPL Electric Utilities Corp,PA,Investor Owned,1477678,141.4,267.6,86.3,99.1,55.1,168.5,True,True,True,True
+54913-MA,NSTAR Electric Company,MA,Investor Owned,1463349,272.4,127.9,74.8,69.2,197.6,58.7,True,False,False,False
+803-AZ,Arizona Public Service Co,AZ,Investor Owned,1426947,102.7,86.3,79.0,78.7,23.7,7.6,False,False,False,False
+13781-MN,Northern States Power Co - Minnesota,MN,Investor Owned,1375763,287.8,234.5,88.1,103.0,199.7,131.5,True,False,True,False
+4176-CT,Connecticut Light & Power Co,CT,Investor Owned,1345292,138.1,188.4,90.1,79.3,48.0,109.1,True,True,False,True
+1167-MD,Baltimore Gas & Electric Co,MD,Investor Owned,1345150,136.3,166.6,82.0,64.2,54.3,102.4,True,True,False,True
+19436-MO,Union Electric Co - (MO),MO,Investor Owned,1284472,206.0,407.3,91.0,102.0,115.0,305.3,True,True,True,True
+15500-WA,Puget Sound Energy Inc,WA,Investor Owned,1258468,503.0,659.7,146.0,182.7,357.0,477.0,True,True,True,True
+56697-IL,Ameren Illinois Company,IL,Investor Owned,1251245,270.7,367.8,135.0,121.4,135.7,246.4,True,True,False,True
+20847-WI,Wisconsin Electric Power Co,WI,Investor Owned,1228534,125.7,251.0,53.1,95.7,72.6,155.3,False,True,True,True
+16572-AZ,Salt River Project,AZ,Political Subdivision,1182229,55.4,64.6,42.3,50.6,13.1,13.9,False,True,True,True
+9726-NJ,Jersey Central Power & Lt Co,NJ,Investor Owned,1153378,147.7,379.4,116.2,236.4,31.5,143.0,True,True,True,True
+13407-NV,Nevada Power Co,NV,Investor Owned,1113426,47.2,72.1,35.0,53.0,12.2,19.0,True,True,True,True
+13998-OH,Ohio Edison Co,OH,Investor Owned,1067297,118.4,350.9,89.8,117.5,28.5,233.4,True,True,True,True
+14354-UT,PacifiCorp,UT,Investor Owned,1054136,213.9,121.8,177.6,106.9,36.3,14.9,True,False,False,False
+15248-OR,Portland General Electric Co,OR,Investor Owned,954189,208.3,384.7,76.7,115.0,131.7,269.7,True,True,True,True
+16604-TX,City of San Antonio - (TX),TX,Municipal,940662,147.1,118.0,51.1,66.1,96.1,51.9,True,False,True,False
+3278-TX,AEP Texas Central Company,TX,Investor Owned,921564,209.4,280.7,155.2,158.1,54.2,122.6,True,True,True,True
+15470-IN,"Duke Energy Indiana, LLC",IN,Investor Owned,919154,217.9,402.4,133.1,106.2,84.8,296.3,True,True,False,True
+17539-SC,"Dominion Energy South Carolina, Inc",SC,Investor Owned,835280,388.0,719.0,95.3,83.9,292.7,635.1,True,True,False,True
+3542-OH,Duke Energy Ohio Inc,OH,Investor Owned,760555,177.5,222.4,119.9,104.8,57.6,117.5,True,True,False,True
+12341-IA,MidAmerican Energy Co,IA,Investor Owned,750247,132.7,168.0,94.7,76.3,38.0,91.7,True,True,False,True
+3755-OH,Cleveland Electric Illum Co,OH,Investor Owned,745881,201.5,890.8,110.8,134.6,90.7,756.2,True,True,True,True
+5416-SC,"Duke Energy Carolinas, LLC",SC,Investor Owned,738436,251.0,2759.2,141.3,174.3,109.7,2584.9,True,True,True,True
+3266-ME,Central Maine Power Co,ME,Investor Owned,685861,544.4,1289.4,195.8,194.2,348.6,1095.2,False,True,False,True
+14354-OR,PacifiCorp,OR,Investor Owned,645587,234.6,296.8,128.0,105.0,106.6,191.8,True,True,False,True
+9191-ID,Idaho Power Co,ID,Investor Owned,636130,179.9,169.3,145.7,141.6,34.2,27.6,True,False,False,False
+4922-OH,Dayton Power & Light Co,OH,Investor Owned,619282,124.4,280.2,98.2,99.7,26.1,180.5,False,True,True,True
+15270-MD,Potomac Electric Power Co,MD,Investor Owned,604786,139.7,90.4,116.0,48.3,23.7,42.1,True,False,False,True
+15474-OK,Public Service Co of Oklahoma,OK,Investor Owned,582915,332.4,808.5,98.4,107.2,233.9,701.3,True,True,True,True
+1015-TX,Austin Energy,TX,Municipal,575518,166.3,1179.9,50.5,78.9,115.8,1101.0,True,True,True,True
+963-NJ,Atlantic City Electric Co,NJ,Investor Owned,573227,551.3,101.0,117.7,52.7,433.7,48.3,True,False,False,False
+10171-KY,Kentucky Utilities Co,KY,Investor Owned,559439,147.0,561.5,100.7,82.3,46.3,479.1,True,True,False,True
+15473-NM,Public Service Co of NM,NM,Investor Owned,557399,95.7,169.9,74.7,111.0,21.0,58.9,True,True,True,True
+15472-NH,Public Service Co of NH,NH,Investor Owned,555603,400.7,538.4,122.0,82.9,278.7,455.5,True,True,False,True
+733-VA,Appalachian Power Co,VA,Investor Owned,553079,603.9,1086.3,325.4,342.2,278.4,744.1,True,True,True,True
+9273-IN,AES Indiana,IN,Investor Owned,540000,167.1,336.3,51.1,83.3,116.0,253.0,True,True,True,True
+16868-WA,City of Seattle - (WA),WA,Municipal,527764,152.6,192.4,66.9,111.9,85.7,80.4,False,True,True,False
+13214-RI,The Narragansett Electric Co,RI,Investor Owned,514651,393.1,130.6,58.6,57.7,334.5,72.9,True,False,False,False
+9324-IN,Indiana Michigan Power Co,IN,Investor Owned,485658,357.1,198.4,133.9,91.6,223.2,106.7,True,False,False,False
+20860-WI,Wisconsin Public Service Corp,WI,Investor Owned,469667,213.0,415.0,138.0,92.0,75.0,323.0,False,True,False,True
+11249-KY,Louisville Gas & Electric Co,KY,Investor Owned,448013,143.1,608.6,76.8,82.1,66.2,526.4,True,True,True,True
+733-WV,Appalachian Power Co,WV,Investor Owned,417331,862.6,1272.1,626.1,530.5,236.4,741.5,True,True,False,True
+17166-NV,Sierra Pacific Power Co,NV,Investor Owned,400458,179.0,339.6,113.7,168.0,65.3,171.6,True,True,True,True
+22500-KS,"Evergy Kansas Central, Inc",KS,Investor Owned,394945,177.6,214.0,117.6,92.8,60.0,121.2,True,True,False,True
+12796-WV,Monongahela Power Co,WV,Investor Owned,391428,624.6,948.7,335.0,457.4,289.7,491.4,True,True,True,True
+12825-MT,NorthWestern Energy LLC - (MT),MT,Investor Owned,383135,172.8,153.8,119.9,112.4,52.9,41.3,False,False,False,False
+12698-MO,Evergy Missouri West,MO,Investor Owned,350586,201.1,236.6,118.2,113.9,82.9,122.7,True,True,False,True
+10005-KS,"Evergy Kansas South, Inc",KS,Investor Owned,348043,261.7,188.1,112.3,85.1,149.5,103.0,True,False,False,False
+15270-DC,Potomac Electric Power Co,DC,Investor Owned,347904,110.8,51.6,106.1,31.2,4.7,20.4,True,False,False,True
+5027-DE,Delmarva Power,DE,Investor Owned,340680,181.3,117.7,121.0,68.0,60.3,49.7,True,False,False,False
+5078-TX,"Denton County Elec Coop, Inc",TX,Cooperative,333690,34.9,47.9,32.2,34.4,2.6,13.4,True,True,True,True
+18997-OH,The Toledo Edison Co,OH,Investor Owned,313541,130.6,187.4,60.0,89.0,70.6,98.3,True,True,True,True
+10000-MO,Evergy Metro,MO,Investor Owned,313505,272.3,322.5,80.4,97.8,192.0,224.7,True,True,True,True
+10000-KS,Evergy Metro,KS,Investor Owned,288273,154.2,331.9,72.3,67.8,82.0,264.0,True,True,False,True
+15263-MD,The Potomac Edison Company,MD,Investor Owned,288257,322.9,257.3,137.5,152.0,185.4,105.3,True,False,True,False
+9601-GA,Jackson Electric Member Corp - (GA),GA,Cooperative,275057,375.5,185.2,68.3,72.3,307.2,112.9,True,False,True,False
+20885-FL,Withlacoochee River Elec Coop,FL,Cooperative,271246,131.6,522.0,114.2,92.2,17.4,429.8,False,True,False,True
+17718-TX,Southwestern Public Service Co,TX,Investor Owned,270149,154.3,281.7,98.1,125.7,56.3,156.1,True,True,True,True
+13780-WI,Northern States Power Co,WI,Investor Owned,263161,166.6,230.4,96.7,105.1,69.9,125.3,True,True,True,True
+3660-WA,PUD No 1 of Clark County - (WA),WA,Political Subdivision,238063,108.3,177.2,26.8,51.8,81.5,125.4,True,True,True,True
+3916-GA,Cobb Electric Membership Corp,GA,Cooperative,222657,33.6,48.5,33.6,33.4,0.0,15.1,True,True,False,True
+5027-MD,Delmarva Power,MD,Investor Owned,215634,191.7,107.7,146.3,59.3,45.3,48.3,True,False,False,True
+17543-SC,South Carolina Public Service Authority,SC,State,215561,103.7,56.3,19.9,47.6,83.8,8.7,True,False,True,False
+16865-GA,Sawnee Electric Membership Corporation,GA,Cooperative,203530,238.5,103.2,52.2,33.9,186.4,69.3,True,False,False,False
+20404-TX,AEP Texas North Company,TX,Investor Owned,200476,193.2,128.6,92.4,104.8,100.7,23.8,True,False,True,False
+3757-FL,"Clay Electric Cooperative, Inc - (FL)",FL,Cooperative,196630,190.2,1013.5,163.4,203.5,26.9,810.0,True,True,True,True
+17698-LA,Southwestern Electric Power Co,LA,Investor Owned,191414,658.8,1936.1,296.4,340.6,362.4,1595.4,True,True,True,True
+3046-SC,Duke Energy Progress - (NC),SC,Investor Owned,180575,863.3,196.5,162.7,125.0,700.7,71.6,True,False,False,False
+11479-WI,Madison Gas & Electric Co,WI,Investor Owned,170341,36.7,130.4,26.9,30.8,9.9,99.6,True,True,True,True
+9216-CA,Imperial Irrigation District,CA,Political Subdivision,166111,67.6,113.1,45.3,62.6,22.3,50.5,False,True,True,True
+1179-ME,Versant Power,ME,Investor Owned,165449,1663.0,1393.7,345.0,334.7,1318.0,1059.0,True,False,False,False
+22053-KY,Kentucky Power Co,KY,Investor Owned,160774,765.8,961.9,452.1,371.2,313.7,590.7,True,True,False,True
+5860-MO,Empire District Electric Co,MO,Investor Owned,160704,137.5,230.5,129.9,123.9,7.6,106.6,True,True,False,True
+15263-WV,The Potomac Edison Company,WV,Investor Owned,155497,269.9,309.5,165.3,224.7,104.6,84.8,True,True,True,False
+7090-GA,GreyStone Power Corporation,GA,Cooperative,153733,199.7,184.1,93.2,93.8,106.5,90.3,True,False,True,False
+19446-KY,Duke Energy Kentucky,KY,Investor Owned,152376,147.2,150.8,105.9,87.2,41.3,63.6,True,True,False,True
+11501-TX,Magic Valley Electric Coop Inc,TX,Cooperative,149858,90.0,304.4,74.5,180.3,15.5,124.0,True,True,True,True
+689-MN,Connexus Energy,MN,Cooperative,148632,42.6,96.6,26.0,31.6,16.6,65.0,True,True,True,True
+14354-WY,PacifiCorp,WY,Investor Owned,148217,285.1,130.3,187.2,89.3,97.9,41.0,True,False,False,False
+20065-GA,Walton Electric Member Corp,GA,Cooperative,142230,141.6,310.9,91.6,153.2,50.0,157.7,True,True,True,True
+14354-WA,PacifiCorp,WA,Investor Owned,140273,169.4,126.4,113.7,75.7,55.7,50.7,True,False,False,False
+12647-MN,"ALLETE, Inc.",MN,Investor Owned,139872,192.4,127.9,103.4,108.6,89.0,19.3,False,False,True,False
+1613-SC,Berkeley Electric Coop Inc,SC,Cooperative,135213,567.0,171.6,147.8,92.9,419.1,78.7,True,False,False,False
+21632-NC,EnergyUnited Elec Member Corp,NC,Cooperative,133277,244.8,271.6,89.9,124.7,154.9,146.9,True,True,True,False
+38084-MI,Great Lakes Energy Coop,MI,Cooperative,133028,500.8,1716.8,162.7,258.1,338.1,1458.7,True,True,True,True
+9324-MI,Indiana Michigan Power Co,MI,Investor Owned,132525,930.8,525.4,288.5,189.0,642.3,336.3,True,False,False,False
+19490-TX,United Electric Coop Service Inc - (TX),TX,Cooperative,132200,109.1,140.2,68.1,90.0,41.0,50.2,True,True,True,True
+17698-AR,Southwestern Electric Power Co,AR,Investor Owned,129162,309.2,663.3,110.7,218.4,198.5,444.9,True,True,True,True
+5070-DE,Delaware Electric Cooperative,DE,Cooperative,120447,149.5,96.8,117.0,68.2,32.5,28.6,True,False,False,False
+17718-NM,Southwestern Public Service Co,NM,Investor Owned,119830,142.9,214.3,111.3,132.3,31.6,82.0,True,True,True,True
+25177-MN,Dakota Electric Association,MN,Cooperative,117505,33.1,35.8,23.9,19.0,9.2,16.7,True,True,False,True
+590-CA,City of Anaheim - (CA),CA,Municipal,117000,45.5,35.5,45.5,35.5,0.0,0.0,True,False,False,False
+56146-CO,"Black Hills Colorado Electric, LLC",CO,Investor Owned,111502,104.8,174.5,85.7,94.5,19.1,80.1,True,True,True,True
+17832-GA,Snapping Shoals El Member Corp,GA,Cooperative,110819,79.0,314.9,67.8,99.5,11.3,215.4,True,True,True,True
+16088-CA,City of Riverside - (CA),CA,Municipal,110480,70.2,77.4,47.7,71.0,22.6,6.4,False,True,True,False
+19728-AZ,"UNS Electric, Inc",AZ,Investor Owned,108034,175.3,106.2,79.8,56.1,95.6,50.0,True,False,False,False
+13781-SD,Northern States Power Co - Minnesota,SD,Investor Owned,107525,401.2,113.9,125.9,67.8,275.4,46.1,True,False,False,False
+7752-TX,Guadalupe Valley Elec Coop Inc,TX,Cooperative,107036,75.2,160.7,44.6,105.4,30.6,55.3,True,True,True,True
+6342-AR,First Electric Coop Corp,AR,Cooperative,103674,247.7,538.8,190.4,201.8,57.3,337.0,True,True,True,True
+17066-VA,Shenandoah Valley Elec Coop,VA,Cooperative,101226,322.8,351.5,188.1,222.2,134.7,129.3,True,True,True,False
+6022-OR,City of Eugene - (OR),OR,Municipal,100777,142.9,54.3,46.2,54.3,96.7,0.0,True,False,True,False
+8786-SC,Horry Electric Coop Inc,SC,Cooperative,100332,238.4,133.3,66.3,102.8,172.2,30.5,False,False,True,False
+13781-ND,Northern States Power Co - Minnesota,ND,Investor Owned,96332,75.2,68.7,74.2,56.1,1.0,12.6,True,False,False,True
+16613-TX,Sam Houston Electric Coop Inc,TX,Cooperative,95874,469.0,1861.3,281.3,351.7,187.7,1509.7,False,True,True,True
+13337-NE,Nebraska Public Power District,NE,Political Subdivision,95148,101.8,113.2,59.9,73.7,41.9,39.5,True,True,True,False
+6182-TX,"Farmers Electric Coop, Inc - (TX)",TX,Cooperative,94603,213.5,178.3,111.9,60.9,101.6,117.4,False,False,False,True
+1149-AL,Baldwin County El Member Corp,AL,Cooperative,92539,106.3,94.4,66.6,36.9,39.7,57.5,True,False,False,True
+14354-ID,PacifiCorp,ID,Investor Owned,91462,395.2,179.2,238.1,134.2,157.1,45.1,True,False,False,False
+3841-MS,Coast Electric Power Assn - (MS),MS,Cooperative,91460,84.8,168.5,33.8,95.8,50.9,72.7,True,True,True,True
+4432-GA,Coweta-Fayette El Member Corp,GA,Cooperative,89944,154.3,257.9,90.8,145.8,63.5,112.1,True,True,True,True
+19435-NC,Union Electric Membership Corp - (NC),NC,Cooperative,88138,175.7,165.6,59.5,53.2,116.2,112.4,False,False,False,False
+5399-TN,Duck River Elec Member Corp,TN,Cooperative,86690,218.0,257.8,140.9,156.9,77.1,100.9,False,True,True,True
+12341-IL,MidAmerican Energy Co,IL,Investor Owned,86395,315.0,340.0,118.0,148.3,197.0,191.7,True,True,True,False
+19545-SD,"Black Hills Power, Inc.",SD,Investor Owned,82900,944.8,216.2,75.6,47.8,869.2,168.4,True,False,False,False
+14398-SC,Palmetto Electric Coop Inc,SC,Cooperative,81346,73.6,284.0,46.3,35.0,27.3,249.0,True,True,False,True
+14289-AR,Ozarks Electric Coop Corp - (AR),AR,Cooperative,81038,109.7,394.9,61.9,59.1,47.8,335.8,True,True,False,True
+1889-NC,Blue Ridge Elec Member Corp - (NC),NC,Cooperative,80146,135.0,2220.3,73.4,90.9,61.7,2129.5,True,True,True,True
+6395-MT,Flathead Electric Coop Inc,MT,Cooperative,79942,349.1,544.3,160.9,189.9,188.2,354.4,False,True,True,True
+16496-NC,Rutherford Elec Member Corp,NC,Cooperative,78498,73.1,1942.0,52.6,194.0,20.5,1748.1,True,True,True,True
+17252-MS,Singing River Elec Cooperative,MS,Cooperative,78172,155.6,187.1,146.6,158.9,8.9,28.3,False,True,True,True
+20130-KY,Warren Rural Elec Coop Corp,KY,Cooperative,76489,135.0,654.7,98.4,156.6,36.6,498.1,True,True,True,True
+4675-MO,Cuivre River Electric Coop Inc,MO,Cooperative,74501,150.2,176.5,94.8,136.0,55.3,40.5,True,True,True,False
+1890-SC,Blue Ridge Electric Coop Inc - (SC),SC,Cooperative,74014,203.5,1892.1,112.1,174.1,91.5,1718.0,False,True,True,True
+17564-KY,South Kentucky Rural E C C,KY,Cooperative,73125,195.6,1270.3,173.1,289.1,22.4,981.2,True,True,True,True
+14606-FL,"Peace River Electric Coop, Inc",FL,Cooperative,70946,145.0,587.2,139.9,125.8,5.1,461.4,True,True,False,True
+3502-FL,"Choctawhatche Elec Coop, Inc",FL,Cooperative,68761,111.5,177.9,81.0,76.7,30.5,101.3,True,True,False,True
+5574-MN,East Central Energy,MN,Cooperative,68191,108.9,119.2,70.8,76.4,38.1,42.7,True,True,True,True
+14251-KY,Owen Electric Coop Inc,KY,Cooperative,67902,139.3,187.0,116.3,109.2,23.0,77.8,True,True,False,True
+11291-NC,Lumbee River Elec Member Corp,NC,Cooperative,67781,213.5,202.7,109.5,117.2,104.0,85.6,True,False,True,False
+3248-GA,Central Georgia El Member Corp,GA,Cooperative,67204,237.6,402.0,97.2,86.8,140.3,315.3,True,True,False,True
+14062-OK,Oklahoma Electric Coop Inc,OK,Cooperative,65768,653.3,162.3,110.8,61.6,542.5,100.6,False,False,False,False
+14232-MN,Otter Tail Power Co,MN,Investor Owned,65759,60.7,269.5,60.7,124.8,0.0,144.8,True,True,True,True
+9996-KS,City of Kansas City - (KS),KS,Municipal,65369,540.6,452.6,292.7,162.4,247.9,290.1,True,False,False,True
+13809-SD,NorthWestern Energy - (SD),SD,Investor Owned,64904,106.7,104.1,81.5,74.0,25.2,30.1,False,False,False,True
+10768-SC,"Laurens Electric Coop, Inc",SC,Cooperative,64821,141.6,2886.4,92.3,122.3,49.2,2764.1,True,True,True,True
+1886-KY,Blue Grass Energy Coop Corp,KY,Cooperative,63305,194.2,752.1,125.8,230.8,68.5,521.3,True,True,True,True
+19390-PA,"UGI Utilities, Inc",PA,Investor Owned,62704,197.3,119.0,63.0,80.0,134.3,39.0,True,False,True,False
+8773-CO,"Holy Cross Electric Assn, Inc",CO,Cooperative,61197,80.4,62.7,76.4,62.7,4.0,0.0,True,False,False,False
+14232-ND,Otter Tail Power Co,ND,Investor Owned,60770,131.5,317.8,131.5,129.1,0.0,188.7,True,True,False,True
+24949-ND,Cass County Elec Coop Inc,ND,Cooperative,60022,54.7,253.8,40.9,23.8,13.8,230.0,True,True,False,True
+9964-KY,Kenergy Corp,KY,Cooperative,59750,119.5,694.4,100.7,149.5,18.8,544.9,True,True,True,True
+21244-VA,"Southside Electric Coop, Inc",VA,Cooperative,59312,521.2,930.2,189.1,301.4,332.1,628.7,True,True,True,True
+16181-MN,Rochester Public Utilities,MN,Municipal,58981,109.2,55.1,32.9,31.0,76.3,24.1,False,False,False,False
+19578-MI,Upper Peninsula Power Company,MI,Investor Owned,58485,246.5,425.0,206.0,172.4,40.5,252.6,False,True,False,True
+19981-NC,Wake Electric Membership Corp,NC,Cooperative,58110,178.8,218.1,69.3,111.5,109.5,106.6,True,True,True,False
+16587-KY,Salt River Electric Coop Corp,KY,Cooperative,57946,125.5,592.1,86.3,138.0,39.2,454.1,True,True,True,True
+1579-WA,PUD No 1 of Benton County,WA,Political Subdivision,57780,46.7,71.3,30.5,41.2,16.3,30.1,True,True,True,True
+562-GA,Amicalola Electric Member Corp,GA,Cooperative,56980,686.1,1259.0,395.7,471.2,290.3,787.8,False,True,True,True
+3081-GA,Carroll Electric Member Corp - (GA),GA,Cooperative,56946,222.7,237.1,103.7,130.7,119.0,106.5,True,True,True,False
+20996-MN,Wright-Hennepin Coop Elec Assn,MN,Cooperative,56939,71.7,50.7,38.6,27.1,33.0,23.6,True,False,False,False
+3503-MD,"Choptank Electric Cooperative, Inc",MD,Cooperative,56839,205.8,157.2,105.9,117.3,100.0,39.8,True,False,True,False
+15257-CO,"Poudre Valley REA, Inc",CO,Cooperative,56552,578.9,180.7,149.6,63.2,429.3,117.5,True,False,False,False
+19189-AZ,Trico Electric Cooperative Inc,AZ,Cooperative,56123,113.3,159.3,62.9,77.2,50.4,82.2,True,True,True,True
+18449-FL,"Talquin Electric Coop, Inc",FL,Cooperative,56006,394.0,1385.6,271.7,238.2,122.3,1147.4,True,True,False,True
+21567-LA,"Washington-St Tammany E C, Inc",LA,Cooperative,55871,254.2,807.2,254.2,371.0,0.0,436.2,True,True,True,True
+14563-MS,Pearl River Valley El Pwr Assn,MS,Cooperative,54018,168.5,286.1,135.9,230.0,32.6,56.1,False,True,True,True
+9575-KY,Jackson Energy Coop Corp - (KY),KY,Cooperative,53902,362.1,1075.3,180.8,296.7,181.3,778.7,False,True,True,True
+10697-MN,Lake Country Power,MN,Cooperative,51603,479.9,311.7,221.3,153.7,258.6,158.0,True,False,False,False
+19579-TX,Upshur Rural Elec Coop Corp,TX,Cooperative,50881,1312.6,2792.4,1144.6,947.9,167.9,1844.6,True,True,False,True
+12524-KS,Midwest Energy Inc - (KS),KS,Cooperative,50434,282.9,407.2,170.6,249.6,112.3,157.6,True,True,True,True
+3461-WY,Cheyenne Light Fuel & Power,WY,Investor Owned,50163,56.6,52.9,40.4,35.4,16.2,17.5,True,False,False,True
+10331-TN,Kingsport Power Co,TN,Investor Owned,49690,375.6,568.3,212.2,171.4,163.4,396.9,True,True,False,True
+57483-CA,Liberty Utilities,CA,Investor Owned,48925,391.6,540.6,266.7,398.6,124.9,142.0,False,True,True,True
+8699-WA,Inland Power & Light Company,WA,Cooperative,48907,3129.1,380.3,299.2,254.0,2829.9,126.3,True,False,False,False
+4618-AL,"Cullman Electric Coop, Inc",AL,Cooperative,48573,867.5,722.2,369.2,380.8,498.3,341.4,True,False,True,False
+4577-MN,Crow Wing Cooperative Power & Light Comp,MN,Cooperative,48210,273.0,109.3,66.3,64.2,206.7,45.1,True,False,False,False
+26510-NH,Liberty Utilities (Granite State Electri,NH,Investor Owned,48072,181.3,244.1,156.6,118.3,24.7,125.8,True,True,False,True
+3222-AL,Central Alabama Electric Coop,AL,Cooperative,47827,145.3,444.3,135.6,223.5,9.7,220.8,True,True,True,True
+14354-CA,PacifiCorp,CA,Investor Owned,47309,451.4,1150.8,235.5,223.6,215.9,927.2,True,True,False,True
+10539-CO,"La Plata Electric Assn, Inc",CO,Cooperative,47128,149.5,177.0,65.7,74.4,83.9,102.7,True,True,True,True
+21538-AZ,"Mohave Electric Cooperative, Inc.",AZ,Cooperative,45941,140.7,169.8,44.1,126.5,96.6,43.3,False,True,True,False
+16606-SC,"Santee Electric Coop, Inc",SC,Cooperative,45110,1220.3,295.3,151.8,146.6,1068.5,148.7,True,False,False,False
+4975-TX,Deep East Texas Elec Coop Inc,TX,Cooperative,45019,770.7,1737.7,478.4,1037.4,292.4,700.4,False,True,True,True
+3828-MI,Cloverland Electric Co-op,MI,Cooperative,44687,612.2,652.4,249.2,318.4,363.0,333.9,True,True,True,False
+8571-NC,Town of High Point,NC,Municipal,44670,1051.8,103.4,54.6,72.2,997.2,31.2,True,False,True,False
+11646-GA,City of Marietta - (GA),GA,Municipal,42732,79.6,146.9,75.0,121.6,4.6,25.3,True,True,True,True
+11256-CO,City of Loveland - (CO),CO,Municipal,42408,42.3,42.9,32.3,22.3,10.0,20.6,False,True,False,True
+20927-TX,"Wood County Electric Coop, Inc",TX,Cooperative,42180,393.3,1300.4,225.7,643.6,167.7,656.8,True,True,True,True
+20521-WV,Wheeling Power Co,WV,Investor Owned,41032,484.2,714.8,429.0,560.2,55.2,154.7,True,True,True,True
+7625-TN,City of Greeneville - (TN),TN,Municipal,40975,129.7,390.9,99.7,105.6,30.0,285.3,True,True,True,True
+16930-TN,Sequachee Valley Electric Coop,TN,Cooperative,39977,180.1,364.4,158.8,244.4,21.3,120.0,False,True,True,True
+108-WI,Adams-Columbia Electric Coop,WI,Cooperative,39954,122.8,159.0,62.8,145.1,60.0,13.9,True,True,True,False
+8447-IN,Hendricks County Rural E M C,IN,Cooperative,39631,127.4,168.3,75.3,57.4,52.1,110.8,True,True,False,True
+13676-AR,"North Arkansas Elec Coop, Inc",AR,Cooperative,39367,270.8,1244.4,244.2,204.0,26.5,1040.4,True,True,False,True
+3291-VA,Central Virginia Electric Coop,VA,Cooperative,39308,419.8,493.7,308.3,395.3,111.5,98.3,True,True,True,False
+13651-KY,Nolin Rural Electric Coop Corp,KY,Cooperative,39185,200.5,376.1,113.8,55.7,86.8,320.5,True,True,False,True
+20785-NC,City of Wilson - (NC),NC,Municipal,38293,43.1,80.5,11.7,53.0,31.4,27.5,True,True,True,False
+7887-GA,Habersham Electric Membership Corp,GA,Cooperative,37921,545.4,618.3,157.0,203.5,388.4,414.8,False,True,True,True
+9689-GA,Jefferson Electric Member Corp,GA,Cooperative,37006,1231.0,3553.2,113.6,117.4,1117.4,3435.8,True,True,True,True
+3245-FL,"Central Florida Elec Coop, Inc",FL,Cooperative,36885,224.8,2158.7,160.7,179.0,64.0,1979.7,True,True,True,True
+10944-WA,PUD No 1 of Lewis County - (WA),WA,Political Subdivision,36079,497.7,609.6,249.3,476.2,248.4,133.5,False,True,True,False
+2001-MO,Boone Electric Coop,MO,Cooperative,35882,224.8,92.6,58.3,50.3,166.5,42.3,True,False,False,False
+12929-IN,South Central Indiana REMC,IN,Cooperative,35860,961.5,1568.0,359.8,305.0,601.7,1263.0,False,True,False,True
+13735-MS,Northcentral Mississippi E P A,MS,Cooperative,35275,860.0,297.2,145.1,239.6,714.9,57.6,True,False,True,False
+19558-AK,Homer Electric Assn Inc,AK,Cooperative,34587,567.5,754.3,223.8,276.7,343.6,477.5,False,True,True,True
+4150-NC,City of Concord - (NC),NC,Municipal,34517,122.9,113.0,56.3,113.0,66.7,0.0,False,False,True,False
+15671-NC,Randolph Electric Member Corp,NC,Cooperative,34131,391.1,240.1,108.3,115.1,282.8,125.0,True,False,True,False
+4280-AR,Conway Corporation,AR,Municipal,33995,63.6,153.0,63.6,52.1,0.0,101.0,False,True,False,True
+11053-IA,Corridor Energy Cooperative,IA,Cooperative,32966,155.1,125.7,100.6,125.7,54.5,0.0,False,False,True,False
+20603-IN,Northeastern Rural E M C,IN,Cooperative,32900,107.4,54.1,81.6,53.3,25.8,0.8,True,False,False,False
+20510-KS,"Wheatland Electric Coop, Inc",KS,Cooperative,32361,237.2,249.9,111.8,116.2,125.4,133.7,True,True,True,True
+18940-IN,Tipmont Rural Elec Member Corp,IN,Cooperative,32292,409.8,255.8,170.9,121.9,238.9,133.9,True,False,False,False
+8723-MI,City of Holland - (MI),MI,Municipal,32200,40.7,152.3,27.2,34.4,13.5,117.9,True,True,True,True
+9778-IN,Johnson County Rural E M C,IN,Cooperative,32127,74.7,204.9,31.7,32.1,43.1,172.7,True,True,True,True
+12243-KY,Meade County Rural E C C,KY,Cooperative,31899,193.2,476.8,94.0,108.6,99.2,368.2,False,True,True,True
+3812-TN,City of Clinton - (TN),TN,Municipal,31429,212.9,195.3,117.7,127.1,95.2,68.2,True,False,True,False
+12260-VA,Mecklenburg Electric Cooperative,VA,Cooperative,31280,378.9,441.9,191.5,254.1,187.3,187.8,True,True,True,True
+6374-MA,Fitchburg Gas & Elec Light Co,MA,Investor Owned,31034,108.8,384.6,86.3,76.5,22.5,308.2,True,True,False,True
+9699-NM,"Jemez Mountains Elec Coop, Inc",NM,Cooperative,31000,262.2,1035.5,262.2,719.5,0.0,316.0,True,True,True,True
+9605-KY,Jackson Purchase Energy Corporation,KY,Cooperative,30865,146.2,378.0,130.4,145.6,15.7,232.4,True,True,True,True
+31833-GA,Okefenoke Rural El Member Corp,GA,Cooperative,30750,197.7,1088.9,175.8,192.8,21.9,896.1,True,True,True,True
+10618-MN,Lake Region Electric Cooperative - (MN),MN,Cooperative,30079,209.1,244.4,121.0,108.9,88.1,135.5,False,True,False,True
+3687-KY,Clark Energy Coop Inc - (KY),KY,Cooperative,29554,342.2,915.7,158.4,262.3,183.8,653.4,True,True,True,True
+16226-NC,City of Rocky Mount - (NC),NC,Municipal,29489,116.3,94.6,51.8,71.5,64.5,23.1,False,False,True,False
+10171-VA,Kentucky Utilities Co,VA,Investor Owned,29437,212.0,890.2,122.0,134.7,90.0,755.5,True,True,True,True
+18360-FL,Suwannee Valley Elec Coop Inc,FL,Cooperative,29092,411.5,4770.6,307.7,281.1,103.8,4489.5,True,True,False,True
+13664-NE,Norris Public Power District,NE,Political Subdivision,29031,197.8,994.7,158.6,301.4,39.2,693.3,True,True,True,True
+22822-IN,Clark County Rural E M C - (IN),IN,Cooperative,28999,142.5,205.4,117.1,68.2,25.3,137.3,True,True,False,True
+18019-MN,Stearns Cooperative Elec Assn,MN,Cooperative,28917,223.1,113.4,102.7,81.1,120.4,32.3,True,False,False,False
+18339-NC,Surry-Yadkin Elec Member Corp,NC,Cooperative,28798,236.8,684.6,109.3,181.9,127.5,502.7,True,True,True,True
+9292-KY,Inter County Energy Coop Corp - (KY),KY,Cooperative,28625,328.4,244.2,102.3,118.4,226.1,125.9,True,False,True,False
+18498-KY,Taylor County Rural E C C,KY,Cooperative,28162,234.9,522.8,140.7,177.3,94.3,345.5,False,True,True,True
+3600-MO,Citizens Electric Corporation - (MO),MO,Cooperative,28056,101.3,722.9,54.7,124.2,46.7,598.7,True,True,True,True
+19156-WY,Powder River Energy Corp,WY,Cooperative,27766,419.7,424.3,266.3,257.3,153.3,167.0,True,True,False,True
+554-IA,City of Ames - (IA),IA,Municipal,27665,41.8,31.1,41.8,18.3,0.0,12.8,False,False,False,True
+14268-KY,City of Owensboro - (KY),KY,Municipal,27385,90.2,107.1,62.6,95.1,27.5,12.0,True,True,True,False
+20841-AL,"Wiregrass Electric Coop, Inc",AL,Cooperative,26902,321.1,227.8,130.5,105.0,190.6,122.8,True,False,False,False
+10599-OK,"Lake Region Electric Coop, Inc - (OK)",OK,Cooperative,26736,198.1,301.7,191.6,105.5,6.5,196.2,True,True,False,True
+17267-SD,Sioux Valley SW Elec Coop,SD,Cooperative,26620,284.4,67.1,138.9,67.1,145.5,0.0,True,False,False,False
+5204-AL,Dixie Electric Coop - (AL),AL,Cooperative,26553,47.6,293.9,47.4,165.4,0.2,128.5,False,True,True,True
+6442-KY,Fleming-Mason Energy Coop Inc,KY,Cooperative,26386,218.6,470.8,103.7,198.9,114.9,271.9,True,True,True,True
+19162-TN,Tri-County Elec Member Corp (TN),TN,Cooperative,26277,280.6,467.0,243.6,282.0,37.1,185.0,True,True,True,True
+19162-KY,Tri-County Elec Member Corp (TN),KY,Cooperative,26277,246.3,636.1,235.2,263.2,11.1,373.0,True,True,True,True
+6194-KY,Farmers Rural Electric Coop Corp - (KY),KY,Cooperative,25594,199.1,1082.3,150.9,274.6,48.2,807.7,False,True,True,True
+13416-NC,City of New Bern - (NC),NC,Municipal,25372,42.2,131.9,4.3,46.6,37.9,85.3,True,True,True,True
+15138-MO,"Platte-Clay Electric Coop, Inc",MO,Cooperative,25253,108.0,90.0,83.2,58.7,24.8,31.3,True,False,False,True
+9576-IN,Jackson County Rural E M C - (IN),IN,Cooperative,25229,148.1,352.7,113.8,162.9,34.4,189.8,False,True,True,True
+19806-TX,"Victoria Electric Coop, Inc",TX,Cooperative,25198,80.1,246.4,64.9,187.8,15.2,58.6,True,True,True,True
+4430-AL,"Covington Electric Coop, Inc",AL,Cooperative,25037,97.4,215.2,82.2,106.4,15.2,108.8,True,True,True,True
+8179-IN,Harrison County Rural E M C,IN,Cooperative,24980,207.1,457.3,115.3,147.0,91.9,310.3,True,True,True,True
+3226-OK,"Central Rural Electric Cooperative, Inc",OK,Cooperative,24833,348.5,339.1,186.4,135.2,162.0,203.9,True,False,False,True
+17697-IL,Southwestern Electric Coop Inc - (IL),IL,Cooperative,24810,270.0,306.7,156.7,238.7,113.3,68.1,False,True,True,False
+55982-TX,Heart of Texas Electric Coop,TX,Cooperative,24685,131.2,412.3,107.0,261.5,24.3,150.8,True,True,True,True
+19840-NV,"Valley Electric Assn, Inc",NV,Cooperative,24626,118.8,107.5,82.1,45.1,36.7,62.4,True,False,False,True
+16751-MO,Three Rivers Electric Coop,MO,Cooperative,24579,186.2,147.0,86.4,126.9,99.8,20.0,True,False,True,False
+3843-GA,Coastal Electric Member Corp - (GA),GA,Cooperative,24542,133.0,1473.7,100.4,546.3,32.6,927.5,False,True,True,True
+5605-IA,Eastern Iowa Light & Power Coop,IA,Cooperative,24200,128.1,165.4,98.1,93.8,29.9,71.6,True,True,False,True
+14468-MN,People's Cooperative Services,MN,Cooperative,24017,265.2,106.6,66.6,57.1,198.6,49.5,True,False,False,False
+4401-OK,"Cotton Electric Coop, Inc",OK,Cooperative,23781,530.0,479.3,186.5,231.1,343.6,248.2,False,False,True,False
+16461-TX,"Rusk County Electric Coop, Inc",TX,Cooperative,23706,938.7,1882.2,417.9,433.1,520.8,1449.1,True,True,True,True
+3250-NC,Central Electric Membership Corp. - (NC),NC,Cooperative,23325,251.4,343.0,93.9,154.8,157.5,188.2,True,True,True,True
+10170-OK,"Kiamichi Electric Coop, Inc",OK,Cooperative,23168,335.8,1517.5,212.6,484.7,123.2,1032.7,True,True,True,True
+15344-WI,Polk-Burnett Electric Coop,WI,Cooperative,22552,124.2,105.4,71.0,44.6,53.2,60.8,True,False,False,True
+14717-NC,Pee Dee Electric Member Corp,NC,Cooperative,22020,232.0,343.1,157.1,162.1,74.9,180.9,True,True,True,True
+407-GA,Altamaha Electric Member Corp,GA,Cooperative,21886,133.7,6037.5,38.9,5872.7,94.7,164.8,True,True,True,True
+4524-MO,"Crawford Electric Coop, Inc",MO,Cooperative,21820,316.7,626.5,294.3,263.6,22.4,362.9,True,True,False,True
+10624-GA,Southern Rivers Energy,GA,Cooperative,21757,775.2,693.1,196.5,262.3,578.6,430.8,True,False,True,False
+5644-SC,"Edisto Electric Coop, Inc",SC,Cooperative,21495,1683.3,1014.5,65.0,288.4,1618.2,726.0,False,False,True,False
+12301-ND,Nodak Electric Coop Inc,ND,Cooperative,21486,181.0,243.8,156.7,126.1,24.3,117.7,True,True,False,True
+59013-WA,PUD No 1 of Jefferson County,WA,Political Subdivision,21336,475.7,537.5,138.8,394.0,336.9,143.6,True,True,True,False
+14864-AR,Petit Jean Electric Coop Corp,AR,Cooperative,21058,351.7,453.1,213.2,208.2,138.5,244.8,True,True,False,True
+16971-MN,Shakopee Public Utilities Comm,MN,Municipal,21002,40.5,8.6,40.5,8.6,0.0,0.0,False,False,False,False
+13831-CT,City of Norwich - (CT),CT,Municipal,20996,35.9,304.6,35.9,203.3,0.0,101.2,True,True,True,True
+40438-OR,Columbia River Peoples Ut Dist,OR,Political Subdivision,20860,536.1,129.5,66.9,54.4,469.2,75.1,False,False,False,False
+19790-ND,Verendrye Electric Coop Inc,ND,Cooperative,20746,106.4,41.9,68.4,41.9,38.1,0.0,False,False,False,False
+9191-OR,Idaho Power Co,OR,Investor Owned,20304,331.9,318.9,282.8,289.9,49.1,29.0,True,False,True,False
+16060-WI,Riverland Energy Cooperative,WI,Cooperative,20218,110.1,204.6,89.7,119.9,20.4,84.7,True,True,True,True
+15700-GA,Rayle Electric Membership Corp,GA,Cooperative,20154,225.7,1473.3,129.4,289.6,96.3,1183.7,True,True,True,True
+19667-IN,Utilities Dist-Western IN REMC,IN,Cooperative,20030,508.1,1145.2,340.4,355.2,167.8,790.0,True,True,True,True
+3478-OK,Cimarron Electric Coop,OK,Cooperative,19960,2640.9,85.3,34.1,38.1,2606.9,47.2,False,False,True,False
+1251-WI,Barron Electric Coop,WI,Cooperative,19887,286.6,263.1,127.4,146.4,159.2,116.8,True,False,True,False
+24753-IN,Boone County Rural EMC,IN,Cooperative,19861,138.7,115.7,120.0,115.7,18.8,0.0,True,False,False,False
+19161-FL,"Tri-County Electric Coop, Inc (FL)",FL,Cooperative,19681,268.8,6465.9,227.3,649.6,41.5,5816.3,True,True,True,True
+12990-OH,Consolidated Cooperative,OH,Cooperative,19405,260.3,245.3,119.0,99.3,141.3,146.0,True,False,False,True
+10019-KS,FreeState Electric Coop,KS,Cooperative,19144,316.1,417.4,295.5,372.1,20.6,45.3,False,True,True,True
+4317-OR,"Coos-Curry Electric Coop, Inc",OR,Cooperative,18713,176.9,330.3,117.9,126.4,59.0,203.8,False,True,True,True
+17044-KY,"Shelby Energy Coop, Inc - (KY)",KY,Cooperative,18640,272.8,401.6,120.1,187.3,152.7,214.3,False,True,True,True
+11571-WI,Manitowoc Public Utilities,WI,Municipal,18328,18.9,45.2,8.1,8.3,10.8,36.8,True,True,True,True
+13936-WI,Oakdale Electric Coop,WI,Cooperative,18227,168.7,140.9,129.9,82.1,38.8,58.8,True,False,False,True
+8761-OH,Holmes-Wayne Electric Coop Inc,OH,Cooperative,18117,379.8,361.5,318.3,339.7,61.6,21.9,False,False,True,False
+20477-OH,City of Westerville - (OH),OH,Municipal,18095,62.3,42.2,43.3,21.2,19.0,21.0,True,False,False,True
+15054-OH,"Pioneer Rural Elec Coop, Inc - (OH)",OH,Cooperative,17852,113.7,142.1,74.0,106.0,39.7,36.1,False,True,True,False
+6709-SC,Easley Combined Utility System,SC,Municipal,17677,54.0,307.0,54.0,96.5,0.0,210.5,True,True,True,True
+8774-MA,City of Holyoke - (MA),MA,Municipal,17671,34.2,68.0,34.2,68.0,0.0,0.0,True,True,True,False
+12692-MT,"Missoula Electric Coop, Inc",MT,Cooperative,17426,239.0,1034.5,239.0,344.7,0.0,689.7,True,True,True,True
+12642-IA,Maquoketa Valley Rrl Elec Coop,IA,Cooperative,17412,78.6,161.0,44.1,63.8,34.5,97.3,True,True,True,True
+5862-CO,"Empire Electric Assn, Inc",CO,Cooperative,17322,87.7,149.7,87.7,149.7,0.0,0.0,True,True,True,False
+11560-VA,City of Manassas - (VA),VA,Municipal,17185,47.8,95.1,47.8,79.0,0.0,16.1,True,True,True,True
+19325-OR,Umatilla Electric Coop Assn,OR,Cooperative,17097,499.0,140.3,275.7,84.6,223.3,55.7,True,False,False,False
+11200-OH,"Lorain-Medina R E C, Inc",OH,Cooperative,16897,108.7,195.0,106.8,153.1,1.9,41.9,True,True,True,True
+20146-GA,Washington Elec Member Corp,GA,Cooperative,16863,1289.5,3145.0,252.7,911.2,1036.8,2233.8,True,True,True,True
+25295-IN,Western Indiana Energy REMC,IN,Cooperative,16813,306.7,1125.7,231.0,244.0,75.7,881.8,True,True,True,True
+18955-IL,"Tri-County Electric Coop, Inc (IL)",IL,Cooperative,16715,208.8,253.7,145.9,59.3,62.9,194.4,True,True,False,True
+18848-GA,City of Thomasville - (GA),GA,Municipal,16598,162.3,735.0,140.2,154.0,22.1,581.0,True,True,True,True
+7716-CT,Groton Dept of Utilities - (CT),CT,Municipal,16395,146.4,102.6,99.0,71.2,47.4,31.4,False,False,False,False
+6957-UT,"Garkane Energy Coop, Inc",UT,Cooperative,16312,411.6,859.8,142.7,644.6,268.9,215.1,False,True,True,False
+15073-KS,"Pioneer Electric Coop, Inc - (KS)",KS,Cooperative,16243,151.3,206.5,142.7,166.2,8.7,40.3,True,True,True,True
+4146-TX,Concho Valley Elec Coop Inc,TX,Cooperative,16173,909.4,382.1,423.4,382.1,486.0,0.0,True,False,False,False
+1273-TX,"Bartlett Electric Coop, Inc",TX,Cooperative,16141,124.8,841.5,85.7,178.5,39.1,663.0,True,True,True,True
+12546-MN,Mille Lacs Energy Cooperative,MN,Cooperative,16042,160.2,199.6,122.3,160.2,37.9,39.4,True,True,True,True
+16101-NC,Roanoke Electric Member Corp,NC,Cooperative,15996,214.8,145.1,166.7,138.9,48.0,6.2,True,False,False,False
+2248-VA,Bristol Virginia Utilities,VA,Municipal,15989,50.3,199.6,27.7,34.9,22.7,164.8,True,True,True,True
+16368-MN,Runestone Electric Assn,MN,Cooperative,15376,318.1,86.6,137.4,74.8,180.8,11.8,False,False,False,False
+15507-TN,City of Pulaski - (TN),TN,Municipal,15329,179.7,579.9,66.5,146.4,113.2,433.4,True,True,True,True
+18336-WI,Superior Water and Light Co,WI,Investor Owned,14818,76.3,44.6,24.1,11.4,52.2,33.3,False,False,False,False
+13679-MA,Town of North Attleborough - (MA),MA,Municipal,13940,21.8,20.3,8.3,20.3,13.5,0.0,True,False,True,False
+5773-MN,City of Elk River,MN,Municipal,13610,29.1,25.0,29.1,9.1,0.0,15.9,False,False,False,True
+8034-OH,Hancock-Wood Electric Coop Inc,OH,Cooperative,13535,121.5,70.7,121.5,45.0,0.0,25.7,True,False,False,True
+5585-IL,Eastern Illinois Elec Coop,IL,Cooperative,13517,331.7,368.3,128.4,153.9,203.3,214.4,True,True,True,True
+5578-MS,East Mississippi Elec Pwr Assn,MS,Cooperative,12974,444.6,396.8,156.2,303.9,288.4,92.9,True,False,True,False
+19501-OH,"Union Rural Electric Coop, Inc",OH,Cooperative,12813,102.8,213.4,95.9,63.7,6.8,149.6,True,True,False,True
+16382-OK,"Rural Electric Coop, Inc - (OK)",OK,Cooperative,12757,397.1,518.1,197.1,189.8,200.0,328.3,True,True,False,True
+9475-MN,Itasca-Mantrap Co-op Electrical Assn,MN,Cooperative,12710,216.1,169.0,131.0,107.0,85.1,61.9,True,False,False,False
+14246-MN,City of Owatonna - (MN),MN,Municipal,12489,15.5,69.9,5.9,16.9,9.6,53.0,True,True,True,True
+14232-SD,Otter Tail Power Co,SD,Investor Owned,12464,78.2,150.5,78.2,128.5,0.0,22.0,True,True,True,True
+1708-KY,Big Sandy Rural Elec Coop Corp,KY,Cooperative,12399,732.9,1342.6,203.2,849.4,529.6,493.2,True,True,True,False
+13196-ND,Northern Plains Electric Coop,ND,Cooperative,12276,219.1,394.9,188.5,274.4,30.6,120.5,True,True,True,True
+18047-MN,Steele-Waseca Cooperative Electric,MN,Cooperative,12052,91.2,64.3,52.6,46.6,38.6,17.6,True,False,False,False
+2651-OH,Butler Rural Electric Coop Inc - (OH),OH,Cooperative,11916,153.3,197.9,107.4,89.5,45.9,108.4,True,True,False,True
+5656-NC,Edgecombe-Martin County E M C,NC,Cooperative,11742,165.5,139.5,115.1,105.5,50.4,34.1,True,False,False,False
+13647-IN,Noble County R E M C,IN,Cooperative,11730,228.3,166.0,116.3,95.3,111.9,70.6,True,False,False,False
+3268-MO,Central Missouri Elec Coop Inc,MO,Cooperative,11569,1023.8,213.8,135.5,97.5,888.3,116.4,False,False,False,False
+12515-OH,"Midwest Electric, Inc - (OH)",OH,Cooperative,11284,223.8,292.3,107.0,83.6,116.8,208.7,True,True,False,True
+31833-FL,Okefenoke Rural El Member Corp,FL,Cooperative,11268,238.0,890.7,214.1,255.0,23.9,635.7,True,True,True,True
+3295-WA,City of Centralia - (WA),WA,Municipal,10938,111.1,177.3,62.0,69.4,49.1,108.0,False,True,True,True
+5417-WI,Dunn County Electric Coop,WI,Cooperative,10623,429.1,114.4,124.8,64.7,304.3,49.7,True,False,False,False
+305-MI,Alger-Delta Coop Electric Assn,MI,Cooperative,10361,303.9,763.9,211.8,198.1,92.2,565.8,True,True,False,True
+7096-IL,City of Geneva - (IL),IL,Municipal,10246,24.7,91.4,24.7,53.6,0.0,37.8,False,True,True,True
+17184-AR,City of Siloam Springs - (AR),AR,Municipal,10071,106.7,23.9,45.0,23.9,61.7,0.0,True,False,False,False
+13693-OH,"North Central Elec Coop, Inc - (OH)",OH,Cooperative,9758,132.5,113.5,103.2,111.1,29.3,2.4,True,False,True,False
+5860-KS,Empire District Electric Co,KS,Investor Owned,9511,296.8,148.7,139.1,86.5,157.7,62.1,True,False,False,False
+12227-MN,Meeker Coop Light & Power Assn,MN,Cooperative,9449,151.9,109.0,111.2,101.3,40.7,7.6,True,False,False,False
+21075-CO,Y-W Electric Assn Inc,CO,Cooperative,8832,207.0,412.7,207.0,412.7,0.0,0.0,False,True,True,False
+8055-MO,City of Hannibal - (MO),MO,Municipal,8825,176.6,41.0,52.2,32.9,124.4,8.1,True,False,False,False
+4237-MO,Consolidated Electric Coop,MO,Cooperative,8359,159.9,189.3,77.0,111.0,83.0,78.3,True,True,True,False
+4717-ND,Dakota Valley Elec Coop Inc,ND,Cooperative,7049,161.0,875.4,125.3,129.9,35.7,745.5,True,True,True,True
+6258-MN,Federated Rural Electric Assn,MN,Cooperative,7018,573.1,100.3,157.1,100.3,416.0,0.0,True,False,False,False
+13750-SD,"Northern Electric Coop, Inc",SD,Cooperative,6938,70.4,65.4,69.8,56.3,0.6,9.1,False,False,False,True
+5860-OK,Empire District Electric Co,OK,Investor Owned,5557,326.3,506.8,191.8,91.3,134.5,415.5,True,True,False,True
+40304-MN,Minnesota Valley Coop L&P Assn,MN,Cooperative,5423,131.0,122.5,61.3,94.3,69.7,28.2,True,False,True,False
+155-MN,Agralite Electric Coop,MN,Cooperative,5409,445.6,187.3,111.9,104.2,333.7,83.1,True,False,False,False
+12341-SD,MidAmerican Energy Co,SD,Investor Owned,5389,69.3,297.7,69.3,51.3,0.0,246.3,True,True,False,True
+5860-AR,Empire District Electric Co,AR,Investor Owned,5329,250.2,394.3,77.5,105.6,172.7,288.7,True,True,True,True
+8319-IA,Heartland Power Coop,IA,Cooperative,5265,208.7,83.3,52.6,64.1,156.2,19.2,True,False,True,False
+20213-WI,Waupun Utilities,WI,Municipal,4533,2.5,9.0,2.5,9.0,0.0,0.0,False,True,True,False
+17267-MN,Sioux Valley SW Elec Coop,MN,Cooperative,3893,300.0,54.4,86.2,54.4,213.8,0.0,True,False,False,False
+9230-IA,City of Independence - (IA),IA,Municipal,3196,25.7,10.3,25.7,5.8,0.0,4.6,False,False,False,True
+2089-CT,Bozrah Light & Power Company,CT,Municipal,2791,296.2,227.3,151.8,179.6,144.4,47.8,False,False,True,False
